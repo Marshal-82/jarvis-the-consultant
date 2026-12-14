@@ -2,15 +2,22 @@
 
 **Jarvis** is an AI-powered NetSuite consulting and solution-architecture assistant created by Isidro Spencer.
 
-It is designed to support NetSuite professionals with business-process analysis, solution architecture, accounting and operational considerations, SuiteCloud development, integrations, technical documentation, and implementation planning.
-
 ## Download Jarvis 0.58.7
 
-**[Download the Jarvis skill package (ZIP)](https://github.com/Marshal-82/jarvis-the-consultant/releases/download/v0.58.7/jarvis-the-consultant-v0.58.7-public-submission.zip)**
+**[Download the Jarvis plugin package (ZIP)](https://github.com/Marshal-82/jarvis-the-consultant/releases/download/v0.58.7/jarvis-the-consultant-v0.58.7-public-submission.zip)**
 
-[View release notes and all release assets](https://github.com/Marshal-82/jarvis-the-consultant/releases/tag/v0.58.7)
+[View release notes and assets](https://github.com/Marshal-82/jarvis-the-consultant/releases/tag/v0.58.7) · [How to import Jarvis](https://marshal-82.github.io/jarvis-the-consultant/import/)
 
-The package contains the Jarvis skill and its supporting files. Download and extract the ZIP, then use the included skill files and the installation instructions for your compatible skill environment.
+The package contains the Jarvis skill and its supporting files. Follow the import guide for steps and troubleshooting.
+
+## What Jarvis helps with
+
+- NetSuite functional and technical consulting.
+- Solution architecture and implementation strategy.
+- Manufacturing and financial processes.
+- SuiteScript and integrations.
+- Troubleshooting and root-cause analysis.
+- Technical documentation and best practices.
 
 ## Principles
 
@@ -26,7 +33,6 @@ Jarvis is an advisory tool. Its output should be reviewed by qualified personnel
 
 - Publisher: **Isidro Spencer**
 - Current downloadable version: **0.58.7**
-- GitHub: https://github.com/Marshal-82
 - Website: https://marshal-82.github.io/jarvis-the-consultant/
 - Support: https://github.com/Marshal-82/jarvis-the-consultant/issues
 
