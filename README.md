@@ -4,6 +4,14 @@
 
 It is designed to support NetSuite professionals with business-process analysis, solution architecture, accounting and operational considerations, SuiteCloud development, integrations, technical documentation, and implementation planning.
 
+## Download Jarvis 0.58.7
+
+**[Download the Jarvis skill package (ZIP)](https://github.com/Marshal-82/jarvis-the-consultant/releases/download/v0.58.7/jarvis-the-consultant-v0.58.7-public-submission.zip)**
+
+[View release notes and all release assets](https://github.com/Marshal-82/jarvis-the-consultant/releases/tag/v0.58.7)
+
+The package contains the Jarvis skill and its supporting files. Download and extract the ZIP, then use the included skill files and the installation instructions for your compatible skill environment.
+
 ## Principles
 
 - Prefer standard NetSuite capabilities where they meet the requirement.
@@ -17,6 +25,7 @@ Jarvis is an advisory tool. Its output should be reviewed by qualified personnel
 ## Project and publisher information
 
 - Publisher: **Isidro Spencer**
+- Current downloadable version: **0.58.7**
 - GitHub: https://github.com/Marshal-82
 - Website: https://marshal-82.github.io/jarvis-the-consultant/
 - Support: https://github.com/Marshal-82/jarvis-the-consultant/issues
